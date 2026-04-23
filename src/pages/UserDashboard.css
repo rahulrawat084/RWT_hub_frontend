@@ -1,0 +1,37 @@
+
+ .customer-page{
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+height:80vh;
+text-align:center;
+
+}
+
+.customer-buttons{
+
+margin-top:30px;
+
+}
+
+.customer-buttons button{
+
+padding:12px 25px;
+margin:10px;
+font-size:16px;
+cursor:pointer;
+border:none;
+background:#ff9800;
+color:white;
+border-radius:5px;
+
+}
+
+.customer-buttons button:hover{
+
+background:#e68900;
+
+}
